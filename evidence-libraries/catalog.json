@@ -1,12 +1,12 @@
 {
   "updated": "2026-12-03",
-  "unique_publications": 683,
+  "unique_publications": 687,
   "libraries": [
     {
       "key": "liver_directed_matrix",
       "title": "Liver-directed treatment matrix",
       "slug": null,
-      "publication_count": 142,
+      "publication_count": 143,
       "papers": [
         {
           "id": "doi:10.1056/nejm199912303412702",
@@ -859,6 +859,12 @@
           "inclusion": [
             "Randomised comparison of radiation-emitting versus conventional biliary stenting, each combined with hepatic arterial infusion chemotherapy, in unresectable Bismuth III–IV perihilar cholangiocarcinoma."
           ]
+        },
+        {
+          "id": "doi:10.1038/s43856-025-01303-w",
+          "inclusion": [
+            "Focused HCC conversion / pretransplant ICI evidence"
+          ]
         }
       ],
       "policy_records": []
@@ -867,7 +873,7 @@
       "key": "systemic_matrix",
       "title": "Cross-tumor systemic treatment",
       "slug": null,
-      "publication_count": 160,
+      "publication_count": 164,
       "papers": [
         {
           "id": "doi:10.1001/jama.2012.7352",
@@ -1827,6 +1833,30 @@
           "id": "doi:10.1159/000550600",
           "inclusion": [
             "HCC treatment before transplant. Planning treatment before the first dose"
+          ]
+        },
+        {
+          "id": "doi:10.1016/s0140-6736(26)01252-3",
+          "inclusion": [
+            "Focused HCC conversion / pretransplant ICI evidence"
+          ]
+        },
+        {
+          "id": "doi:10.1038/s43856-025-01303-w",
+          "inclusion": [
+            "Focused HCC conversion / pretransplant ICI evidence"
+          ]
+        },
+        {
+          "id": "doi:10.1136/jitc-2023-007366",
+          "inclusion": [
+            "Focused HCC conversion / pretransplant ICI evidence"
+          ]
+        },
+        {
+          "id": "doi:10.1016/j.cgh.2026.09.058",
+          "inclusion": [
+            "Focused HCC conversion / pretransplant ICI evidence"
           ]
         }
       ],
@@ -3206,7 +3236,7 @@
       "key": "roadmap_hcc",
       "title": "HCC cancer roadmap",
       "slug": "hcc",
-      "publication_count": 124,
+      "publication_count": 128,
       "papers": [
         {
           "id": "doi:10.1016/j.jhep.2013.06.015",
@@ -3950,6 +3980,30 @@
           "id": "doi:10.1038/s43018-021-00234-4",
           "inclusion": [
             "Perioperative HCC resection evidence supplement"
+          ]
+        },
+        {
+          "id": "doi:10.1016/s0140-6736(26)01252-3",
+          "inclusion": [
+            "Focused HCC conversion / pretransplant ICI evidence"
+          ]
+        },
+        {
+          "id": "doi:10.1038/s43856-025-01303-w",
+          "inclusion": [
+            "Focused HCC conversion / pretransplant ICI evidence"
+          ]
+        },
+        {
+          "id": "doi:10.1136/jitc-2023-007366",
+          "inclusion": [
+            "Focused HCC conversion / pretransplant ICI evidence"
+          ]
+        },
+        {
+          "id": "doi:10.1016/j.cgh.2026.09.058",
+          "inclusion": [
+            "Focused HCC conversion / pretransplant ICI evidence"
           ]
         }
       ],
@@ -6138,7 +6192,7 @@
       "key": "standard_hcc",
       "title": "HCC · standard protocol",
       "slug": "hcc",
-      "publication_count": 85,
+      "publication_count": 87,
       "papers": [
         {
           "id": "doi:10.1056/nejmoa0708857",
@@ -6648,6 +6702,18 @@
           "id": "doi:10.1038/s43018-021-00234-4",
           "inclusion": [
             "Perioperative HCC resection evidence supplement"
+          ]
+        },
+        {
+          "id": "doi:10.1016/s0140-6736(26)01252-3",
+          "inclusion": [
+            "Focused HCC conversion / pretransplant ICI evidence"
+          ]
+        },
+        {
+          "id": "doi:10.1016/j.cgh.2026.09.058",
+          "inclusion": [
+            "Focused HCC conversion / pretransplant ICI evidence"
           ]
         }
       ],
@@ -7630,7 +7696,7 @@
       "key": "high_risk_hcc",
       "title": "HCC · high-risk / boundary protocol",
       "slug": "hcc",
-      "publication_count": 77,
+      "publication_count": 78,
       "papers": [
         {
           "id": "doi:10.1097/tp.0000000000002094",
@@ -8092,6 +8158,12 @@
           "id": "doi:10.1016/j.jhep.2012.03.022",
           "inclusion": [
             "High-risk pathway document, reference V16-64. HCC-B5."
+          ]
+        },
+        {
+          "id": "doi:10.1016/j.cgh.2026.09.058",
+          "inclusion": [
+            "Focused HCC conversion / pretransplant ICI evidence"
           ]
         }
       ],
@@ -9147,7 +9219,7 @@
       "key": "meeting_hcc",
       "title": "HCC meeting record",
       "slug": "hcc",
-      "publication_count": 72,
+      "publication_count": 76,
       "papers": [
         {
           "id": "doi:10.1097/tp.0000000000002094",
@@ -9579,6 +9651,30 @@
           "id": "doi:10.1016/j.jhep.2012.03.022",
           "inclusion": [
             "Combined HCC discussion, HCC-B5."
+          ]
+        },
+        {
+          "id": "doi:10.1016/s0140-6736(26)01252-3",
+          "inclusion": [
+            "Focused HCC conversion / pretransplant ICI evidence"
+          ]
+        },
+        {
+          "id": "doi:10.1038/s43856-025-01303-w",
+          "inclusion": [
+            "Focused HCC conversion / pretransplant ICI evidence"
+          ]
+        },
+        {
+          "id": "doi:10.1136/jitc-2023-007366",
+          "inclusion": [
+            "Focused HCC conversion / pretransplant ICI evidence"
+          ]
+        },
+        {
+          "id": "doi:10.1016/j.cgh.2026.09.058",
+          "inclusion": [
+            "Focused HCC conversion / pretransplant ICI evidence"
           ]
         }
       ],
@@ -16117,8 +16213,56 @@
       "publication_type": "Journal publication",
       "url": "https://doi.org/10.1038/s43018-021-00234-4",
       "tmc": "https://libkey.io/libraries/480/10.1038/s43018-021-00234-4"
+    },
+    "doi:10.1016/s0140-6736(26)01252-3": {
+      "title": "Liver resection after atezolizumab and bevacizumab versus maintenance therapy for locally advanced hepatocellular carcinoma (TALENTOP): a multicentre, open-label, randomised, phase 3 trial.",
+      "author": "Sun",
+      "journal": "Lancet",
+      "year": "2026",
+      "doi": "10.1016/S0140-6736(26)01252-3",
+      "pmid": "42624156",
+      "publication_type": "Journal publication",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/42624156/",
+      "tmc": "https://libkey.io/libraries/480/pmid/42624156",
+      "publisher_citation": "Corrected publisher PDF, Lancet 408:699–710. Methods pp. 701–702; Figure 1 p. 703; Table 1 and efficacy p. 704; Figure 2 p. 705; Figure 3 and Table 2 p. 706; surgery/safety pp. 706–707; limitations pp. 708–709. First page states correction made September 24, 2026. Correction record PMID 42785329 (10.1016/S0140-6736(26)01876-3); standalone correction was not obtained."
+    },
+    "doi:10.1038/s43856-025-01303-w": {
+      "title": "Neoadjuvant transarterial chemoembolization with tyrosine kinase and immune checkpoint inhibitors improves survival from resectable hepatocellular carcinoma in a multicenter, retrospective study (GUIDANCE002).",
+      "author": "Yang",
+      "journal": "Communications Medicine",
+      "year": "2026",
+      "doi": "10.1038/s43856-025-01303-w",
+      "pmid": "41820518",
+      "publication_type": "Journal publication",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/41820518/",
+      "tmc": "https://libkey.io/libraries/480/pmid/41820518",
+      "publisher_citation": "Commun Med 6:139 (2026), article PDF pp. 1–11. Eligibility/regimens p. 2; outcomes/selection p. 3; Table 1 p. 4; full-cohort results and Figure 2 p. 5; resection-subset Figure 3 p. 6; safety p. 7; limitations p. 8. Abstract–Results EFS discrepancy: pp. 1 and 5."
+    },
+    "doi:10.1136/jitc-2023-007366": {
+      "title": "Lenvatinib plus anti-PD-1 antibodies as conversion therapy for patients with unresectable intermediate-advanced hepatocellular carcinoma: a single-arm, phase II trial.",
+      "author": "Zhang",
+      "journal": "J Immunother Cancer",
+      "year": "2023",
+      "doi": "10.1136/jitc-2023-007366",
+      "pmid": "37730273",
+      "publication_type": "Journal publication",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/37730273/",
+      "tmc": "https://libkey.io/libraries/480/pmid/37730273",
+      "publisher_citation": "J Immunother Cancer 2023;11:e007366. Eligibility and treatment p. 2; endpoints p. 3; baseline Table 1 p. 4; response Figure 2 p. 5; surgery and survival p. 6; toxicity and ITT denominators p. 7; exceptions and limitations p. 9. Detailed conversion rules and some safety data reside in supplements not reviewed here."
+    },
+    "doi:10.1016/j.cgh.2026.09.058": {
+      "title": "Pre-Liver Transplant Immunotherapy and Post-Transplant Outcomes in Hepatocellular Carcinoma: Global Leveraging Immunotherapy for Liver Transplantation in Hepatocellular Carcinoma-1 Study.",
+      "author": "Rezaee-Zavareh",
+      "journal": "Clin Gastroenterol Hepatol",
+      "year": "2026",
+      "doi": "10.1016/j.cgh.2026.09.058",
+      "pmid": "43025725",
+      "publication_type": "Journal publication",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43025725/",
+      "tmc": "https://libkey.io/libraries/480/pmid/43025725",
+      "publisher_citation": "PubMed PMID 43025725, Methods/Results/Conclusions abstract, retrieved December 3, 2026. Publisher PDF access was blocked; no PDF or full-text page numbers are claimed. TMC access: https://libkey.io/libraries/480/pmid/43025725."
     }
   },
-  "artifact_release": "V20_consistent_release_2026-11-04",
+  "artifact_release": "HCC_Conversion_Transplant_Evidence_2026-12-03/Artifacts",
   "scope": "Publications represented in the presentation libraries. The evidence index also counts additional references supplied by the clinical documents. Policy records are listed separately."
 }

@@ -11,9 +11,10 @@
     "ampullary",
     "chcca"
   ],
-  "treatment_cards": 49,
-  "references": 96,
-  "local_pdfs": 94,
+  "treatment_cards": 51,
+  "references": 100,
+  "local_pdfs": 97,
   "licensed_pdfs_published": 0,
-  "status": "Clinical review draft"
+  "status": "Clinical review draft",
+  "focused_hcc_update": "2026-12-03"
 }
