@@ -1,6 +1,6 @@
 {
-  "updated": "2026-11-16",
-  "unique_publications": 676,
+  "updated": "2026-12-03",
+  "unique_publications": 683,
   "libraries": [
     {
       "key": "liver_directed_matrix",
@@ -3206,7 +3206,7 @@
       "key": "roadmap_hcc",
       "title": "HCC cancer roadmap",
       "slug": "hcc",
-      "publication_count": 117,
+      "publication_count": 124,
       "papers": [
         {
           "id": "doi:10.1016/j.jhep.2013.06.015",
@@ -3908,6 +3908,48 @@
           "id": "doi:10.1016/j.jhep.2012.03.022",
           "inclusion": [
             "HCC roadmap, early-stage transplant selection and prior nodal disease."
+          ]
+        },
+        {
+          "id": "doi:10.1007/s00268-015-3129-y",
+          "inclusion": [
+            "Perioperative HCC resection evidence supplement"
+          ]
+        },
+        {
+          "id": "doi:10.1186/s13063-024-08340-1",
+          "inclusion": [
+            "Perioperative HCC resection evidence supplement"
+          ]
+        },
+        {
+          "id": "doi:10.1016/s0140-6736(25)01720-9",
+          "inclusion": [
+            "Perioperative HCC resection evidence supplement"
+          ]
+        },
+        {
+          "id": "doi:10.1016/j.annonc.2025.08.2110",
+          "inclusion": [
+            "Perioperative HCC resection evidence supplement"
+          ]
+        },
+        {
+          "id": "doi:10.1016/s2468-1253(21)00385-x",
+          "inclusion": [
+            "Perioperative HCC resection evidence supplement"
+          ]
+        },
+        {
+          "id": "doi:10.1016/s1470-2045(26)00331-1",
+          "inclusion": [
+            "Perioperative HCC resection evidence supplement"
+          ]
+        },
+        {
+          "id": "doi:10.1038/s43018-021-00234-4",
+          "inclusion": [
+            "Perioperative HCC resection evidence supplement"
           ]
         }
       ],
@@ -6096,7 +6138,7 @@
       "key": "standard_hcc",
       "title": "HCC · standard protocol",
       "slug": "hcc",
-      "publication_count": 78,
+      "publication_count": 85,
       "papers": [
         {
           "id": "doi:10.1056/nejmoa0708857",
@@ -6564,6 +6606,48 @@
           "id": "doi:10.1016/j.jhep.2012.03.022",
           "inclusion": [
             "Standard pathway document, reference V16-58."
+          ]
+        },
+        {
+          "id": "doi:10.1007/s00268-015-3129-y",
+          "inclusion": [
+            "Perioperative HCC resection evidence supplement"
+          ]
+        },
+        {
+          "id": "doi:10.1186/s13063-024-08340-1",
+          "inclusion": [
+            "Perioperative HCC resection evidence supplement"
+          ]
+        },
+        {
+          "id": "doi:10.1016/s0140-6736(25)01720-9",
+          "inclusion": [
+            "Perioperative HCC resection evidence supplement"
+          ]
+        },
+        {
+          "id": "doi:10.1016/j.annonc.2025.08.2110",
+          "inclusion": [
+            "Perioperative HCC resection evidence supplement"
+          ]
+        },
+        {
+          "id": "doi:10.1016/s2468-1253(21)00385-x",
+          "inclusion": [
+            "Perioperative HCC resection evidence supplement"
+          ]
+        },
+        {
+          "id": "doi:10.1016/s1470-2045(26)00331-1",
+          "inclusion": [
+            "Perioperative HCC resection evidence supplement"
+          ]
+        },
+        {
+          "id": "doi:10.1038/s43018-021-00234-4",
+          "inclusion": [
+            "Perioperative HCC resection evidence supplement"
           ]
         }
       ],
@@ -15970,6 +16054,69 @@
       "url": "https://doi.org/10.1097/js9.0000000000002089",
       "tmc": "https://libkey.io/libraries/480/pmid/39311927",
       "publisher_citation": "Int J Surg. 2025;111:706–717."
+    },
+    "doi:10.1007/s00268-015-3129-y": {
+      "title": "Long-Term Outcome After Resection of Huge Hepatocellular Carcinoma ≥ 10 cm: Single-Institution Experience with 471 Patients.",
+      "doi": "10.1007/s00268-015-3129-y",
+      "pmid": "26126423",
+      "year": "2015",
+      "publication_type": "Journal publication",
+      "url": "https://doi.org/10.1007/s00268-015-3129-y",
+      "tmc": "https://libkey.io/libraries/480/10.1007/s00268-015-3129-y"
+    },
+    "doi:10.1186/s13063-024-08340-1": {
+      "title": "Neoadjuvant therapy of sequential TACE, camrelizumab, and apatinib for single huge hepatocellular carcinoma (NEO-START): study protocol for a randomized controlled trial.",
+      "doi": "10.1186/s13063-024-08340-1",
+      "pmid": "39030637",
+      "year": "2024",
+      "publication_type": "Journal publication",
+      "url": "https://doi.org/10.1186/s13063-024-08340-1",
+      "tmc": "https://libkey.io/libraries/480/10.1186/s13063-024-08340-1"
+    },
+    "doi:10.1016/s0140-6736(25)01720-9": {
+      "title": "Perioperative camrelizumab plus rivoceranib versus surgery alone in patients with resectable hepatocellular carcinoma at intermediate or high risk of recurrence (CARES-009): a randomised phase 2/3 trial.",
+      "doi": "10.1016/S0140-6736(25)01720-9",
+      "pmid": "41125112",
+      "year": "2025",
+      "publication_type": "Journal publication",
+      "url": "https://doi.org/10.1016/S0140-6736(25)01720-9",
+      "tmc": "https://libkey.io/libraries/480/10.1016/S0140-6736(25)01720-9"
+    },
+    "doi:10.1016/j.annonc.2025.08.2110": {
+      "title": "NEO-START randomized trial: ESMO 2025 interim analysis (1480P)",
+      "doi": "10.1016/j.annonc.2025.08.2110",
+      "pmid": "",
+      "year": "2025",
+      "publication_type": "Conference abstract",
+      "url": "https://doi.org/10.1016/j.annonc.2025.08.2110",
+      "tmc": "https://libkey.io/libraries/480/10.1016/j.annonc.2025.08.2110"
+    },
+    "doi:10.1016/s2468-1253(21)00385-x": {
+      "title": "Neoadjuvant cemiplimab for resectable hepatocellular carcinoma: a single-arm, open-label, phase 2 trial.",
+      "doi": "10.1016/s2468-1253(21)00385-x",
+      "pmid": "35065058",
+      "year": "2022",
+      "publication_type": "Journal publication",
+      "url": "https://doi.org/10.1016/s2468-1253(21)00385-x",
+      "tmc": "https://libkey.io/libraries/480/10.1016/s2468-1253(21)00385-x"
+    },
+    "doi:10.1016/s1470-2045(26)00331-1": {
+      "title": "Neoadjuvant nivolumab plus ipilimumab in surgically resectable hepatocellular carcinoma (PRIME-HCC): a prospective, phase 1b, single-arm trial and translational analyses.",
+      "doi": "10.1016/s1470-2045(26)00331-1",
+      "pmid": "43044626",
+      "year": "2026",
+      "publication_type": "Journal publication",
+      "url": "https://doi.org/10.1016/s1470-2045(26)00331-1",
+      "tmc": "https://libkey.io/libraries/480/10.1016/s1470-2045(26)00331-1"
+    },
+    "doi:10.1038/s43018-021-00234-4": {
+      "title": "Neoadjuvant Cabozantinib and Nivolumab Converts Locally Advanced HCC into Resectable Disease with Enhanced Antitumor Immunity.",
+      "doi": "10.1038/s43018-021-00234-4",
+      "pmid": "34796337",
+      "year": "2021",
+      "publication_type": "Journal publication",
+      "url": "https://doi.org/10.1038/s43018-021-00234-4",
+      "tmc": "https://libkey.io/libraries/480/10.1038/s43018-021-00234-4"
     }
   },
   "artifact_release": "V20_consistent_release_2026-11-04",
