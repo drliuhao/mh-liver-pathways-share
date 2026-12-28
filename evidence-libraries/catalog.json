@@ -1,12 +1,12 @@
 {
-  "updated": "2026-12-03",
-  "unique_publications": 687,
+  "updated": "2026-12-28",
+  "unique_publications": 691,
   "libraries": [
     {
       "key": "liver_directed_matrix",
       "title": "Liver-directed treatment matrix",
       "slug": null,
-      "publication_count": 143,
+      "publication_count": 146,
       "papers": [
         {
           "id": "doi:10.1056/nejm199912303412702",
@@ -865,9 +865,34 @@
           "inclusion": [
             "Focused HCC conversion / pretransplant ICI evidence"
           ]
+        },
+        {
+          "id": "doi:10.3350/cmh.2026.0943",
+          "inclusion": [
+            "Ruptured HCC · focused decision review"
+          ]
+        },
+        {
+          "id": "doi:10.1016/j.jceh.2019.09.007",
+          "inclusion": [
+            "Ruptured HCC · focused decision review"
+          ]
+        },
+        {
+          "id": "doi:10.1136/gutjnl-2023-331695",
+          "inclusion": [
+            "Ruptured HCC · focused decision review"
+          ]
         }
       ],
-      "policy_records": []
+      "policy_records": [
+        {
+          "title": "AFEF 2025 · §7 R7.1"
+        },
+        {
+          "title": "China National Health Commission 2026 · primary liver cancer"
+        }
+      ]
     },
     {
       "key": "systemic_matrix",
@@ -3236,7 +3261,7 @@
       "key": "roadmap_hcc",
       "title": "HCC cancer roadmap",
       "slug": "hcc",
-      "publication_count": 128,
+      "publication_count": 132,
       "papers": [
         {
           "id": "doi:10.1016/j.jhep.2013.06.015",
@@ -4005,11 +4030,44 @@
           "inclusion": [
             "Focused HCC conversion / pretransplant ICI evidence"
           ]
+        },
+        {
+          "id": "doi:10.3350/cmh.2026.0943",
+          "inclusion": [
+            "Ruptured HCC · focused decision review"
+          ]
+        },
+        {
+          "id": "doi:10.1016/j.jceh.2019.09.007",
+          "inclusion": [
+            "Ruptured HCC · focused decision review"
+          ]
+        },
+        {
+          "id": "doi:10.1136/gutjnl-2023-331695",
+          "inclusion": [
+            "Ruptured HCC · focused decision review"
+          ]
+        },
+        {
+          "id": "doi:10.3389/fsurg.2021.722098",
+          "inclusion": [
+            "Ruptured HCC · focused decision review"
+          ]
         }
       ],
       "policy_records": [
         {
           "title": "NCCN Clinical Practice Guidelines in Oncology: Hepatocellular Carcinoma, Version 2.2026 (14 August 2026)"
+        },
+        {
+          "title": "AFEF 2025 · §7 R7.1"
+        },
+        {
+          "title": "China National Health Commission 2026 · primary liver cancer"
+        },
+        {
+          "title": "Adult MELD Exceptions for Transplant Oncology"
         }
       ]
     },
@@ -6192,7 +6250,7 @@
       "key": "standard_hcc",
       "title": "HCC · standard protocol",
       "slug": "hcc",
-      "publication_count": 87,
+      "publication_count": 92,
       "papers": [
         {
           "id": "doi:10.1056/nejmoa0708857",
@@ -6715,6 +6773,36 @@
           "inclusion": [
             "Focused HCC conversion / pretransplant ICI evidence"
           ]
+        },
+        {
+          "id": "doi:10.3350/cmh.2026.0943",
+          "inclusion": [
+            "Ruptured HCC · focused decision review"
+          ]
+        },
+        {
+          "id": "doi:10.1016/j.jceh.2019.09.007",
+          "inclusion": [
+            "Ruptured HCC · focused decision review"
+          ]
+        },
+        {
+          "id": "doi:10.1136/gutjnl-2023-331695",
+          "inclusion": [
+            "Ruptured HCC · focused decision review"
+          ]
+        },
+        {
+          "id": "doi:10.1007/s12094-023-03232-3",
+          "inclusion": [
+            "Ruptured HCC · focused decision review"
+          ]
+        },
+        {
+          "id": "doi:10.3389/fsurg.2021.722098",
+          "inclusion": [
+            "Ruptured HCC · focused decision review"
+          ]
         }
       ],
       "policy_records": [
@@ -6726,6 +6814,12 @@
         },
         {
           "title": "NCCN Clinical Practice Guidelines in Oncology: Hepatocellular Carcinoma, Version 2.2026 (14 August 2026)"
+        },
+        {
+          "title": "AFEF 2025 · §7 R7.1"
+        },
+        {
+          "title": "China National Health Commission 2026 · primary liver cancer"
         }
       ]
     },
@@ -7696,7 +7790,7 @@
       "key": "high_risk_hcc",
       "title": "HCC · high-risk / boundary protocol",
       "slug": "hcc",
-      "publication_count": 78,
+      "publication_count": 79,
       "papers": [
         {
           "id": "doi:10.1097/tp.0000000000002094",
@@ -8164,6 +8258,12 @@
           "id": "doi:10.1016/j.cgh.2026.09.058",
           "inclusion": [
             "Focused HCC conversion / pretransplant ICI evidence"
+          ]
+        },
+        {
+          "id": "doi:10.3389/fsurg.2021.722098",
+          "inclusion": [
+            "Ruptured HCC · focused decision review"
           ]
         }
       ],
@@ -9219,7 +9319,7 @@
       "key": "meeting_hcc",
       "title": "HCC meeting record",
       "slug": "hcc",
-      "publication_count": 76,
+      "publication_count": 79,
       "papers": [
         {
           "id": "doi:10.1097/tp.0000000000002094",
@@ -9676,6 +9776,24 @@
           "inclusion": [
             "Focused HCC conversion / pretransplant ICI evidence"
           ]
+        },
+        {
+          "id": "doi:10.3350/cmh.2026.0943",
+          "inclusion": [
+            "Ruptured HCC · focused decision review"
+          ]
+        },
+        {
+          "id": "doi:10.1016/j.jceh.2019.09.007",
+          "inclusion": [
+            "Ruptured HCC · focused decision review"
+          ]
+        },
+        {
+          "id": "doi:10.3389/fsurg.2021.722098",
+          "inclusion": [
+            "Ruptured HCC · focused decision review"
+          ]
         }
       ],
       "policy_records": [
@@ -9687,6 +9805,12 @@
         },
         {
           "title": "NCCN Clinical Practice Guidelines in Oncology: Hepatocellular Carcinoma, Version 2.2026 (14 August 2026)"
+        },
+        {
+          "title": "AFEF 2025 · §7 R7.1"
+        },
+        {
+          "title": "China National Health Commission 2026 · primary liver cancer"
         }
       ]
     },
@@ -16261,8 +16385,56 @@
       "url": "https://pubmed.ncbi.nlm.nih.gov/43025725/",
       "tmc": "https://libkey.io/libraries/480/pmid/43025725",
       "publisher_citation": "PubMed PMID 43025725, Methods/Results/Conclusions abstract, retrieved December 3, 2026. Publisher PDF access was blocked; no PDF or full-text page numbers are claimed. TMC access: https://libkey.io/libraries/480/pmid/43025725."
+    },
+    "doi:10.3350/cmh.2026.0943": {
+      "title": "2026 KLCA–NCC Korea practice guidelines for the management of hepatocellular carcinoma",
+      "author": "KLCA–NCC",
+      "journal": "Clin Mol Hepatol",
+      "year": "2026",
+      "doi": "10.3350/cmh.2026.0943",
+      "pmid": "42618020",
+      "publication_type": "Journal publication",
+      "url": "https://doi.org/10.3350/cmh.2026.0943",
+      "tmc": "https://libkey.io/libraries/480/pmid/42618020",
+      "publisher_citation": "KLCA–NCC. Clin Mol Hepatol 2026. PDF p. 39."
+    },
+    "doi:10.1136/gutjnl-2023-331695": {
+      "title": "British Society of Gastroenterology guidelines for the management of hepatocellular carcinoma in adults",
+      "author": "Suddle",
+      "journal": "Gut",
+      "year": "2024",
+      "doi": "10.1136/gutjnl-2023-331695",
+      "pmid": "38627031",
+      "publication_type": "Journal publication",
+      "url": "https://doi.org/10.1136/gutjnl-2023-331695",
+      "tmc": "https://libkey.io/libraries/480/pmid/38627031",
+      "publisher_citation": "Suddle. Gut 2024. PDF pp. 2, 16–17."
+    },
+    "doi:10.1016/j.jceh.2019.09.007": {
+      "title": "Indian National Association for Study of the Liver consensus on prevention, diagnosis and management of hepatocellular carcinoma in India · Puri II",
+      "author": "Kumar",
+      "journal": "J Clin Exp Hepatol",
+      "year": "2020",
+      "doi": "10.1016/j.jceh.2019.09.007",
+      "pmid": "32025166",
+      "publication_type": "Journal publication",
+      "url": "https://doi.org/10.1016/j.jceh.2019.09.007",
+      "tmc": "https://libkey.io/libraries/480/pmid/32025166",
+      "publisher_citation": "Kumar. J Clin Exp Hepatol 2020. PDF p. 25."
+    },
+    "doi:10.3389/fsurg.2021.722098": {
+      "title": "Outcomes of living donor liver transplantation in patients with a history of ruptured hepatocellular carcinoma",
+      "author": "Lee",
+      "journal": "Front Surg",
+      "year": "2021",
+      "doi": "10.3389/fsurg.2021.722098",
+      "pmid": "34733878",
+      "publication_type": "Journal publication",
+      "url": "https://doi.org/10.3389/fsurg.2021.722098",
+      "tmc": "https://libkey.io/libraries/480/pmid/34733878",
+      "publisher_citation": "Lee. Front Surg 2021. Results and Table 2."
     }
   },
-  "artifact_release": "HCC_Conversion_Transplant_Evidence_2026-12-03/Artifacts",
+  "artifact_release": "HCC_Rupture_Guidelines_2026-12-28/Artifacts",
   "scope": "Publications represented in the presentation libraries. The evidence index also counts additional references supplied by the clinical documents. Policy records are listed separately."
 }
