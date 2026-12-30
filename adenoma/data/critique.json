@@ -500,7 +500,7 @@
   "32771427": {
     "kind": "systematic review",
     "limitations": [
-      "Only 7 patients from 4 studies, which the authors acknowledge precludes firm conclusions",
+      "Only 7 patients from 4 studies, which the authors acknowledge prevents firm conclusions",
       "All included reports were case reports or small series with no control groups",
       "Heterogeneous imaging modalities and follow-up intervals across the included cases"
     ],
@@ -666,7 +666,7 @@
     "critique": [
       "The 13% versus 0% size split is the cleanest-looking support for the threshold in a contemporary cohort, but it rests on 10 haemorrhages and a sub-5 cm group with zero events; a 0% rate in roughly a hundred patients has an upper 95% bound of about 3%, so the data are compatible with a modest rather than absent risk below 5 cm",
       "Median bleeding size of 8.7 cm means the events cluster far above the threshold, so the data support a cut-point somewhere well above 5 cm as readily as 5 cm itself",
-      "Denominators drift between 187 and 193 without explanation, which matters when the key comparison turns on a handful of events",
+      "Denominators drift between 187 and 193 without explanation, which matters when the key comparison relies on very few events",
       "Size is the lesion's size at some point in a retrospective record, not necessarily at the time of bleeding; a lesion recorded as 8.7 cm may have been smaller when surveillance decisions were made",
       "69% regression with contraceptive cessation is a strong argument for watching rather than resecting, but the comparator is unspecified - no definition of regression and no time point are given in the reported results",
       "No subtype data, so the cohort cannot address whether the bled lesions were sonic hedgehog or beta-catenin exon 7/8, the subtypes that bleed small",
