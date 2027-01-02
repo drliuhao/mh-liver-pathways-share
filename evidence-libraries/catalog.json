@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-28",
+  "updated": "2027-01-01",
   "unique_publications": 691,
   "libraries": [
     {
@@ -16348,7 +16348,7 @@
       "publication_type": "Journal publication",
       "url": "https://pubmed.ncbi.nlm.nih.gov/42624156/",
       "tmc": "https://libkey.io/libraries/480/pmid/42624156",
-      "publisher_citation": "Corrected publisher PDF, Lancet 408:699–710. Methods pp. 701–702; Figure 1 p. 703; Table 1 and efficacy p. 704; Figure 2 p. 705; Figure 3 and Table 2 p. 706; surgery/safety pp. 706–707; limitations pp. 708–709. First page states correction made September 24, 2026. Correction record PMID 42785329 (10.1016/S0140-6736(26)01876-3); standalone correction was not obtained."
+      "publisher_citation": "Corrected publisher PDF, Lancet 408:699–710. Methods pp. 701–702; Figure 1 p. 703; Table 1 and efficacy p. 704; Figure 2 p. 705; Figure 3 and Table 2 p. 706; surgery/safety pp. 706–707; limitations pp. 708–709. First page states correction made September 24, 2026. Correction record PMID 42785329 (10.1016/S0140-6736(26)01876-3); the notice on p. 1174 confirms P = 0.23 for overall survival in Figure 3."
     },
     "doi:10.1038/s43856-025-01303-w": {
       "title": "Neoadjuvant transarterial chemoembolization with tyrosine kinase and immune checkpoint inhibitors improves survival from resectable hepatocellular carcinoma in a multicenter, retrospective study (GUIDANCE002).",
@@ -16376,7 +16376,7 @@
     },
     "doi:10.1016/j.cgh.2026.09.058": {
       "title": "Pre-Liver Transplant Immunotherapy and Post-Transplant Outcomes in Hepatocellular Carcinoma: Global Leveraging Immunotherapy for Liver Transplantation in Hepatocellular Carcinoma-1 Study.",
-      "author": "Rezaee-Zavareh",
+      "author": "LIFT-HCC Investigators",
       "journal": "Clin Gastroenterol Hepatol",
       "year": "2026",
       "doi": "10.1016/j.cgh.2026.09.058",
@@ -16384,7 +16384,7 @@
       "publication_type": "Journal publication",
       "url": "https://pubmed.ncbi.nlm.nih.gov/43025725/",
       "tmc": "https://libkey.io/libraries/480/pmid/43025725",
-      "publisher_citation": "PubMed PMID 43025725, Methods/Results/Conclusions abstract, retrieved December 3, 2026. Publisher PDF access was blocked; no PDF or full-text page numbers are claimed. TMC access: https://libkey.io/libraries/480/pmid/43025725."
+      "publisher_citation": "LIFT-HCC-1 journal proof, PMID 43025725. PDF pp. 5–6 describe selection, follow-up and graft loss. Page 9 reports rejection risk and pp. 9–11 report recurrence. See pp. 14–15 for limitations."
     },
     "doi:10.3350/cmh.2026.0943": {
       "title": "2026 KLCA–NCC Korea practice guidelines for the management of hepatocellular carcinoma",
@@ -16435,6 +16435,6 @@
       "publisher_citation": "Lee. Front Surg 2021. Results and Table 2."
     }
   },
-  "artifact_release": "HCC_Rupture_Guidelines_2026-12-28/Artifacts",
+  "artifact_release": "HCC_Full_Text_2027-01-01/Artifacts",
   "scope": "Publications represented in the presentation libraries. The evidence index also counts additional references supplied by the clinical documents. Policy records are listed separately."
 }
